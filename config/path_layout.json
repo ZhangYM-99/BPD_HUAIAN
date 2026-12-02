@@ -1,0 +1,11 @@
+{
+  "run_from": "repository root",
+  "path_roots": {
+    "data/task": "Current project objects and archived figure inputs",
+    "data/spatial_project": "Earlier spatial/cross-omics/perturbation/MD project tree",
+    "data/single_cell_project": "Earlier single-cell result tree",
+    "data/server": "Former analysis-server home tree, retaining BPD_HUAIAN and BPD subdirectories",
+    "data/local_user": "Other workstation-specific dependencies requiring manual replacement"
+  },
+  "note": "These are relative path relocations, not automatic downloads. Symlinks may point to existing data. Outputs of retained scripts follow their original subdirectory layout."
+}

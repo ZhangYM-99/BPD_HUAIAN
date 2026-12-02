@@ -1,0 +1,183 @@
+﻿figure,panel,title,title_cn,description_cn
+Figure01,A,Study design,研究设计,以bulk外部表型连接P14细胞状态、空间环境及候选机制。
+Figure01,B,Bulk cohort composition,bulk队列组成,6项研究构成8个对比，合计47个病例与47个对照，减少单一队列支配。
+Figure01,C,Bulk expression after cohort adjustment,队列校正后的bulk表达主成分,展示校正后样本结构，供检查残余队列效应；PCA本身不是预测性能证据。
+Figure01,D,Leave one contrast out prediction,留一对比AUROC,平均AUROC为0.875，7/8个对比高于0.5；PND21对比偏离共同方向。
+Figure01,E,Multicohort differential expression,多队列差异表达,整肺表型包含广泛转录改变，为疾病投影提供外部信息。
+Figure01,F,Cross species effect sizes,跨物种效应量,人血与小鼠肺中候选效应存在同向收敛，支持跨组织优先筛选。
+Figure01,G,Human Xenium gene coverage,人Xenium候选基因覆盖,GDF15、GSR、GCLM、ICAM1可测，FTH1等缺失，明确人空间证据边界。
+Figure01,H,Study logic,整合研究逻辑,提出由细胞状态经三种空间视角连接候选机制的整体解释。
+Figure02,A,Whole atlas Scissor assignments,全肺逐细胞Scissor分配,"全肺72,109个细胞中6,377个阳性、5,588个阴性，阳性覆盖多个谱系。"
+Figure02,B,Whole atlas Scissor fractions,全肺各细胞类型Scissor比例,分母为各类型全部细胞；AT1、肺泡巨噬及成纤维细胞承载较强阳性信号。
+Figure02,C,Cell type enrichment,细胞类型富集,富集比揭示表型在状态间分布不均，不以细胞数替代生物学重复。
+Figure02,D,Myeloid state selection,髓系精细状态选择,活化肺泡巨噬和SPP1阳性状态选择率分别84.5%和68.8%，经典单核为0。
+Figure02,E,Epithelial Scissor assignments,上皮逐细胞Scissor分配,"独立上皮模型在14,752个细胞中选择1,140个阳性细胞。"
+Figure02,F,Refined epithelial selection,上皮精细状态选择,Cdkn1a阳性预激AT2选择率27.4%，高于Krt8阳性DATP的3.8%。
+Figure02,G,Same cell agreement,同一细胞的模型一致性,总体一致率84.6%，κ=0.31，阳性Jaccard=0.28，无阳性与阴性直接反转。
+Figure02,H,Huaian program comparison,淮安与公共数据程序比较,比较保留的淮安与公共P14程序方向；每组一个淮安样本仅支持方向性核对。
+Figure03,A,epithelial cell states,上皮状态嵌入,将成熟AT2、预激AT2、炎症AT2、DATP与AT1置于同一转录状态图。
+Figure03,B,epithelial observed expected enrichment,上皮状态观测预期比,高氧中成熟AT2相对减少、预激及损伤状态相对增加。
+Figure03,C,epithelial sample composition,各样本上皮组成,样本均值中成熟AT2从69.1%降至28.9%，预激AT2从9.9%升至29.9%。
+Figure03,D,epithelial condition specific trajectories,分条件上皮轨迹,显示不同条件下状态连续性，为应激预激与过渡状态的关系提供拓扑证据。
+Figure03,E,epithelial sample pseudotime,样本级上皮伪时序,以样本中位数描述轨迹位置，避免将每个细胞当作独立重复。
+Figure03,F,epithelial regulatory activity,上皮转录因子活性变化,应激、增殖及分化调控活动随状态而异，支持功能性状态划分。
+Figure03,G,epithelial communication changes,上皮通讯强度变化,上皮通讯改变具有发送及接收状态特异性。
+Figure03,H,epithelial ligand receptor changes,上皮配体受体变化,App–Cd74等候选相互作用发生重排，为后续受体或配体检测提供线索。
+Figure03,I,epithelial pathway strengths,上皮通路强度,COLLAGEN和LAMININ等通路强度变化显示修复环境改变。
+Figure03,J,Scissor state fractions,精细上皮Scissor比例,独立表型映射将疾病关联集中到预激AT2，而非全部过渡细胞。
+Figure04,A,myeloid cell states,髓系状态嵌入,区分肺泡巨噬、SPP1阳性巨噬和单核细胞等8种精细状态。
+Figure04,B,myeloid observed expected enrichment,髓系状态观测预期比,高氧富集活化巨噬状态，提示免疫变化具有状态特异性。
+Figure04,C,myeloid sample composition,各样本髓系组成,样本分布显示活化与SPP1阳性状态变化并非可由整类髓系细胞数概括。
+Figure04,D,myeloid condition specific trajectories,分条件髓系轨迹,轨迹显示髓系状态之间的转录连续性。
+Figure04,E,myeloid sample pseudotime,样本级髓系伪时序,不同状态具有不同伪时序位置，为状态转换假说提供定位。
+Figure04,F,myeloid regulatory activity,髓系转录因子活性变化,应激及炎症转录因子活动呈状态依赖变化。
+Figure04,G,myeloid communication changes,髓系通讯强度变化,通讯矩阵显示髓系内部信号网络重排。
+Figure04,H,myeloid ligand receptor changes,髓系配体受体变化,Spp1–Cd44、Apoe–TREM2_TYROBP等相互作用提供巨噬功能线索。
+Figure04,I,myeloid pathway strengths,髓系通路强度,CCL、FN1、SPP1等通路的变化连接募集、炎症与基质环境。
+Figure04,J,Myeloid Scissor fractions,精细髓系Scissor比例,活化肺泡和SPP1阳性状态的高选择率将疾病信号与一般单核细胞募集区分。
+Figure05,A,fibroblast cell states,成纤维细胞状态嵌入,将肺泡、活化、基质及收缩型等成纤维状态分开。
+Figure05,B,fibroblast observed expected enrichment,成纤维状态观测预期比,高氧富集活化及Tnc阳性状态，收缩稳态状态相对减少。
+Figure05,C,fibroblast sample composition,各样本成纤维组成,样本级比例揭示成纤维状态替换及组内异质性。
+Figure05,D,fibroblast condition specific trajectories,分条件成纤维轨迹,状态轨迹提供稳态与重塑状态的转录关系。
+Figure05,E,fibroblast sample pseudotime,样本级成纤维伪时序,伪时序以样本汇总，定位不同成纤维状态。
+Figure05,F,fibroblast regulatory activity,成纤维转录因子活性变化,Tnc阳性及活化状态呈不同转录调控活动。
+Figure05,G,fibroblast communication changes,成纤维通讯强度变化,成纤维通讯增强集中于部分状态组合。
+Figure05,H,fibroblast ligand receptor changes,成纤维配体受体变化,胶原和FN1相关相互作用连接活化细胞与基质环境。
+Figure05,I,fibroblast pathway strengths,成纤维通路强度,COLLAGEN、FN1、TENASCIN等信号支持基质重塑。
+Figure05,J,Scissor state fractions,整肺主要区室Scissor比例,间充质偏阳性而内皮偏阴性，为成纤维与血管支持失衡提供整体背景。
+Figure06,A,Air section kxz1,空气组kxz1空间分区,空气组组织展示空间分区的实际形态与尺度。
+Figure06,B,Hyperoxia section gxz10,高氧组gxz10空间分区,高氧组组织展示异质空间分区，避免将整片肺视为均一病灶。
+Figure06,C,Global niche composition without gxz12,剔除gxz12后的全局niche组成,11张保留切片逐一显示niche组成，保留样本异质性。
+Figure06,D,Global niche cell identities,全局niche细胞类型构成,12种组成型niche具有不同的细胞组合，为结构解释提供依据。
+Figure06,E,Global niche effects,全局niche条件效应,Niche11增加6.1个百分点，P=0.230、FDR=0.684；效应量用于提出组织重排假说。
+Figure06,F,Target cell MCN effects,目标细胞MCN条件效应,不同目标细胞MCN成分变化方向不同，说明邻域变化不是单一全肺过程。
+Figure06,G,Alveolar macrophage MCN sample distributions,肺泡巨噬MCN样本分布,肺泡巨噬MCN在各切片间变动，直接展示估计稳定性和异质性。
+Figure06,H,AT2 MCN sample distributions,AT2的MCN样本分布,AT2的MCN分布与巨噬不同，支持目标细胞特异的环境解释。
+Figure06,I,Spatial program effects,空间程序条件效应,TNF、衰老及NRF2等程序呈方向性变化；多重校正后无显著家族结果。
+Figure06,J,Mouse zone program identities,小鼠空间分区的程序特征,空间分区具有不同程序组合，连接结构组成与功能活动。
+Figure07,A,Human section PDL008_slide1,人PDL008第一张切片,PDL008第一切片展示供者特异空间结构。
+Figure07,B,Human section PDL008_slide2,人PDL008第二张切片,PDL008第二切片提供同一供者的另一组织区域。
+Figure07,C,Human section PDL016_slide1,人PDL016第一张切片,PDL016第一切片呈不同空间分区组合。
+Figure07,D,Human section PDL016_slide2,人PDL016第二张切片,PDL016第二切片保留同供者区域异质性。
+Figure07,E,Human section PDL017_slide1,人PDL017第一张切片,PDL017第一切片展示以另一分区为主的组织环境。
+Figure07,F,Human section PDL017_slide2,人PDL017第二张切片,PDL017第二切片支持逐供者、逐切片解释而非将六张切片作为六名供者。
+Figure07,G,Human zone programs,人空间分区的程序特征,12个人源分区具有不同的炎症、氧化还原及基质程序。
+Figure07,H,Human section zone proportions,各人源切片分区比例,分区比例揭示供者和切片差异，图例统一对应六张地图。
+Figure07,I,Human measured candidate expression,人源实测候选基因的细胞类型表达,实测候选的细胞类型表达提供人组织定位依据。
+Figure07,J,Human targeted panel coverage,人源目标面板基因覆盖,明确测量缺失，不把未测FTH1等基因解读为低表达。
+Figure08,A,Cross species candidate effects,跨物种候选效应,人鼠同向效应为候选筛选提供跨物种依据。
+Figure08,B,Cell type pseudobulk candidate effects,细胞类型pseudobulk候选效应,细胞类型pseudobulk定位候选响应的主要区室。
+Figure08,C,Candidate expression and detection,候选表达与检出比例,平均表达与检出比例共同说明候选并非在所有细胞中均匀表达。
+Figure08,D,Mouse spatial candidate context,小鼠空间候选表达环境,小鼠空间表达将候选连接到细胞环境。
+Figure08,E,Human niche candidate context,人源niche内候选表达,人源niche中的实测候选提供跨平台定位支持。
+Figure08,F,Virtual perturbation disease alignment,虚拟扰动与疾病签名的相关性,Fth1与Icam1虚拟敲除响应和疾病签名负相关，优先定位需验证的网络节点。
+Figure08,G,Candidate evidence ranking,候选证据评分,证据评分整合不同层面的支持，用于优先级排序而非疗效评分。
+Figure08,H,Testable multiscale injury model,可检验的多尺度损伤模型,形成应激预激上皮、巨噬活化及结构支持失衡的可检验模型。
+FigureS01,A,Epithelial annotation,上皮注释,将成熟AT2、预激AT2、炎症AT2、DATP与AT1置于同一转录状态图。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,B,Myeloid annotation,髓系注释,区分肺泡巨噬、SPP1阳性巨噬和单核细胞等8种精细状态。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,C,Fibroblast annotation,成纤维注释,将肺泡、活化、基质及收缩型等成纤维状态分开。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,D,Candidate expression detection,候选表达与检出,平均表达与检出比例共同说明候选并非在所有细胞中均匀表达。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,E,Epithelial annotation enrichment,上皮注释富集,高氧中成熟AT2相对减少、预激及损伤状态相对增加。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,F,Myeloid annotation enrichment,髓系注释富集,高氧富集活化巨噬状态，提示免疫变化具有状态特异性。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,G,Fibroblast annotation enrichment,成纤维注释富集,高氧富集活化及Tnc阳性状态，收缩稳态状态相对减少。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。
+FigureS01,H,Input annotation audit,Scissor对象及输入规模,"显示全肺与上皮候选空间大小，共享94个bulk样本及12,334基因参照。 注释与输入审核为后续状态分析提供基础；不把候选表达图当作独立验证。"
+FigureS02,A,Cohort inventory,队列清单,6项研究构成8个对比，合计47个病例与47个对照，减少单一队列支配。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS02,B,Adjusted PCA,校正后主成分,展示校正后样本结构，供检查残余队列效应；PCA本身不是预测性能证据。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS02,C,Leave one contrast out AUROC,留一对比AUROC,平均AUROC为0.875，7/8个对比高于0.5；PND21对比偏离共同方向。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS02,D,Cohort effect concordance,队列效应一致性,对比间效应相关性显示共同信号及异质性，为跨队列整合提供背景。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS02,E,GSE228125 label audit,GSE228125标签核查,GSE228125的12个样本标题与内部标签不一致，采用表达列对应标签后方向得到校正。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS02,F,Differential expression,差异表达,整肺表型包含广泛转录改变，为疾病投影提供外部信息。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS02,G,Scissor inputs,Scissor输入,"区分全肺72,109与上皮14,752细胞的输入规模。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。"
+FigureS02,H,Phenotype projection design,表型投影设计,以bulk外部表型连接P14细胞状态、空间环境及候选机制。 队列核查与稳健性分析支持多队列表型构建；同研究的不同对比不等同独立外部验证。
+FigureS03,A,Whole atlas Scissor assignments,全肺逐细胞Scissor分配,"全肺72,109个细胞中6,377个阳性、5,588个阴性，阳性覆盖多个谱系。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。"
+FigureS03,B,Whole atlas Scissor fractions,全肺各类型Scissor比例,分母为各类型全部细胞；AT1、肺泡巨噬及成纤维细胞承载较强阳性信号。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。
+FigureS03,C,Cell type enrichment,细胞类型富集,富集比揭示表型在状态间分布不均，不以细胞数替代生物学重复。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。
+FigureS03,D,Myeloid state selection,髓系状态选择,活化肺泡巨噬和SPP1阳性状态选择率分别84.5%和68.8%，经典单核为0。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。
+FigureS03,E,Epithelial Scissor assignments,上皮逐细胞Scissor分配,"独立上皮模型在14,752个细胞中选择1,140个阳性细胞。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。"
+FigureS03,F,Refined epithelial selection,精细上皮选择,Cdkn1a阳性预激AT2选择率27.4%，高于Krt8阳性DATP的3.8%。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。
+FigureS03,G,Same cell agreement,同细胞模型一致性,总体一致率84.6%，κ=0.31，阳性Jaccard=0.28，无阳性与阴性直接反转。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。
+FigureS03,H,Scissor model size,各对象Scissor组成,全肺、上皮和淮安分别显示阳性、阴性及中性比例，各自分母独立。 补充展示逐细胞分配、汇总分母与模型一致性，保证地图与统计来源一致。
+FigureS04,A,Single versus multicohort selection,单队列与多队列选择比例,多队列模型恢复肺泡巨噬和成纤维信号，表明原单队列结果受表型来源影响。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,B,Single versus multicohort assignments,单队列与多队列分配,列联表逐细胞比较旧模型与新模型，展示重新分配而非仅比较总数。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,C,KL26 exclusion sensitivity,剔除KL26后的敏感性,剔除KL26后阳性与阴性选择保留约0.85与0.91的一致性指标，支持主要方向的稳定性。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,D,Multicohort cell type enrichment,多队列细胞类型富集,富集比揭示表型在状态间分布不均，不以细胞数替代生物学重复。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,E,Myeloid recovery,髓系疾病关联状态恢复,活化肺泡巨噬和SPP1阳性状态选择率分别84.5%和68.8%，经典单核为0。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,F,Huaian program direction,淮安程序方向,比较保留的淮安与公共P14程序方向；每组一个淮安样本仅支持方向性核对。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,G,Human spatial measurement coverage,人空间实测基因覆盖,GDF15、GSR、GCLM、ICAM1可测，FTH1等缺失，明确人空间证据边界。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS04,H,Bulk label audit,bulk标签核查,表达文件内部WT_HO和WT_NO标签决定GSE228125的最终分组。 单队列和多队列结果的差别揭示表型参照对选择的影响；敏感性比较不要求完全相同的单细胞集合。
+FigureS05,A,Shared epithelial trajectories,共享上皮轨迹,显示不同条件下状态连续性，为应激预激与过渡状态的关系提供拓扑证据。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,B,Condition specific epithelial trajectories,分条件上皮轨迹,显示不同条件下状态连续性，为应激预激与过渡状态的关系提供拓扑证据。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,C,Sample pseudotime,样本伪时序,以样本中位数描述轨迹位置，避免将每个细胞当作独立重复。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,D,Sample cell fractions,样本细胞比例,样本均值中成熟AT2从69.1%降至28.9%，预激AT2从9.9%升至29.9%。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,E,Extended TF changes,扩展转录因子变化,应激、增殖及分化调控活动随状态而异，支持功能性状态划分。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,F,Extended ligand receptor changes,扩展配体受体变化,App–Cd74等候选相互作用发生重排，为后续受体或配体检测提供线索。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,G,Communication matrix,通讯矩阵,上皮通讯改变具有发送及接收状态特异性。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS05,H,Extended pathway strengths,扩展通路强度,COLLAGEN和LAMININ等通路强度变化显示修复环境改变。 扩展上皮状态、轨迹及信号网络，支持应激预激与成熟受阻的研究模型。
+FigureS06,A,Shared myeloid trajectories,共享髓系轨迹,轨迹显示髓系状态之间的转录连续性。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,B,Condition specific myeloid trajectories,分条件髓系轨迹,轨迹显示髓系状态之间的转录连续性。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,C,Sample pseudotime,样本伪时序,不同状态具有不同伪时序位置，为状态转换假说提供定位。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,D,Sample cell fractions,样本细胞比例,样本分布显示活化与SPP1阳性状态变化并非可由整类髓系细胞数概括。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,E,Extended TF changes,扩展转录因子变化,应激及炎症转录因子活动呈状态依赖变化。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,F,Extended ligand receptor changes,扩展配体受体变化,Spp1–Cd44、Apoe–TREM2_TYROBP等相互作用提供巨噬功能线索。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,G,Communication matrix,通讯矩阵,通讯矩阵显示髓系内部信号网络重排。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS06,H,Extended pathway strengths,扩展通路强度,CCL、FN1、SPP1等通路的变化连接募集、炎症与基质环境。 扩展髓系状态、轨迹及网络，支持巨噬活化具有状态特异性。
+FigureS07,A,Communication overall matrix,整肺通讯矩阵,全肺通讯矩阵显示多区室网络重排，连接谱系内分析与整肺环境。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,B,Communication overall interactions,整肺配体受体变化,Spp1–Cd44、Thbs1–Cd36和App–Cd74等相互作用提供跨区室候选线索。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,C,Communication overall pathway,整肺通路强度,整肺COLLAGEN、LAMININ及FN1等通路变化将基质环境置于疾病通讯背景。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,D,Communication fibroblast matrix,成纤维通讯矩阵,成纤维通讯增强集中于部分状态组合。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,E,Communication fibroblast interactions,成纤维配体受体变化,胶原和FN1相关相互作用连接活化细胞与基质环境。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,F,Communication fibroblast pathway,成纤维通路强度,COLLAGEN、FN1、TENASCIN等信号支持基质重塑。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,G,Communication myeloid matrix,髓系通讯矩阵,通讯矩阵显示髓系内部信号网络重排。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS07,H,Communication epithelial matrix,上皮通讯矩阵,上皮通讯改变具有发送及接收状态特异性。 细胞通讯变化连接谱系内及谱系间环境；推断强度不等同实测配体传递。
+FigureS08,A,Mouse section gcz13,小鼠gcz13切片,小鼠gcz13切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,B,Mouse section gcz14,小鼠gcz14切片,小鼠gcz14切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,C,Mouse section gcz15,小鼠gcz15切片,小鼠gcz15切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,D,Mouse section gxz11,小鼠gxz11切片,小鼠gxz11切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,E,Mouse section kcz2,小鼠kcz2切片,小鼠kcz2切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,F,Mouse section kcz3,小鼠kcz3切片,小鼠kcz3切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,G,Mouse section kcz8,小鼠kcz8切片,小鼠kcz8切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,H,Mouse section kxz6,小鼠kxz6切片,小鼠kxz6切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS08,I,Mouse section kxz7,小鼠kxz7切片,小鼠kxz7切片单独显示组织分区及500 µm比例尺，保留该样本的结构异质性，供与主图6的空气及高氧切片比较。 逐一保留其余九张小鼠切片，结合主图两张构成11张主分析切片；检查效应是否由局部区域主导。
+FigureS09,A,Huaian program scores,淮安程序得分,比较保留的淮安与公共P14程序方向；每组一个淮安样本仅支持方向性核对。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,B,Public fibroblast proportions,公共成纤维样本比例,样本级比例揭示成纤维状态替换及组内异质性。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,C,Public fibroblast TF effects,公共成纤维转录因子效应,Tnc阳性及活化状态呈不同转录调控活动。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,D,Cross dataset pathway changes,跨数据集通路变化,公共和淮安通路变化并排展示；通路方向一致或分歧均保留，避免仅挑选一致信号。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,E,Public fibroblast abundance,公共成纤维丰度效应,高氧富集活化及Tnc阳性状态，收缩稳态状态相对减少。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,F,Scissor model comparison,Scissor对象组成比较,比较三个对象的Scissor状态构成；淮安分析保持原状，不与公共模型合并。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,G,Predicted perturbation alignment,预测扰动一致性,Fth1与Icam1虚拟敲除响应和疾病签名负相关，优先定位需验证的网络节点。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS09,H,Directional replication framework,方向性验证框架,形成应激预激上皮、巨噬活化及结构支持失衡的可检验模型。 A为淮安与公共数据程序比较，B、C、E为公共成纤维参照，D为跨数据集通路；F为对象规模，G为公共虚拟扰动，H为框架。不能将所有面板均称为淮安独立验证。
+FigureS10,A,Cross species transcript effects,跨物种转录效应,人鼠同向效应为候选筛选提供跨物种依据。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,B,Candidate single cell effects,候选单细胞效应,细胞类型pseudobulk定位候选响应的主要区室。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,C,Candidate expression,候选表达及检出,平均表达与检出比例共同说明候选并非在所有细胞中均匀表达。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,D,Mouse spatial expression,小鼠空间表达,小鼠空间表达将候选连接到细胞环境。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,E,Human spatial expression,人空间表达,实测候选的细胞类型表达提供人组织定位依据。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,F,Human niche expression,人niche表达,人源niche中的实测候选提供跨平台定位支持。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,G,Evidence priority,证据优先级,证据评分整合不同层面的支持，用于优先级排序而非疗效评分。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS10,H,Human measured genes,人源实测基因,明确测量缺失，不把未测FTH1等基因解读为低表达。 在不同数据层中核对候选方向、细胞来源、空间定位及测量覆盖，支持综合优先级。
+FigureS11,A,Virtual KO alignment,虚拟敲除一致性,Fth1与Icam1虚拟敲除响应和疾病签名负相关，优先定位需验证的网络节点。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,B,Virtual KO program shifts,虚拟敲除程序变化,KO预测程序变化将候选基因与肺泡身份、氧化还原及炎症程序相连接。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,C,Linearized OE program shifts,线性化过表达程序变化,OE面板为KO响应反号，展示线性假设下方向，不代表重新训练的过表达模型。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,D,Observed disease effects,实际疾病效应,细胞类型pseudobulk定位候选响应的主要区室。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,E,Target detection,目标基因检出,平均表达与检出比例共同说明候选并非在所有细胞中均匀表达。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,F,Target evidence ranking,目标证据排序,证据评分整合不同层面的支持，用于优先级排序而非疗效评分。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,G,Mouse niche expression,小鼠niche表达,小鼠niche内候选表达补充目标基因的组织背景。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS11,H,Proposed validation logic,拟议验证逻辑,形成应激预激上皮、巨噬活化及结构支持失衡的可检验模型。 虚拟KO提示网络响应；OE是KO符号反转的线性近似，不能视为独立过表达实验证据。
+FigureS12,A,Protein backbone RMSD,蛋白骨架RMSD,三种体系蛋白骨架RMSD保持有限波动，说明蛋白稳定性需与配体驻留分别评价。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,B,Ligand RMSD after protein alignment,蛋白对齐后的配体RMSD,蛋白对齐后配体位移明显不同；最终20 ns的均值分别为2.836、1.012、3.546 nm。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,C,Nearest protein ligand distance,蛋白配体最近距离,ICAM1及3-HAA体系出现配体远离蛋白的阶段，FTH1–26500更多保持邻近接触。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,D,Protein contacting ligand atoms,接触蛋白的配体原子数,FTH1–26500维持较多蛋白接触原子，支持优先复核该结合构象。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,E,Protein radius of gyration,蛋白回转半径,回转半径描述各蛋白整体紧致程度，不用于比较配体亲和力。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,F,Retained predefined hotspots,预定义热点保留数,预定义热点保留程度区分位点接触与任意表面接触。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,G,Recalculated hydrogen bonds,重新计算的氢键,氢键随时间间断变化，提供极性相互作用的辅助证据。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,H,Protein solvent accessible area,蛋白溶剂可及面积,溶剂可及面积描述蛋白暴露变化，与主链稳定性互补。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,I,Residue fluctuations,残基波动,RMSF定位残基柔性区，不同蛋白不能按相同残基索引直接比较。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS12,J,Hotspot occupancy in original structure numbering,原始结构编号下的热点占有率,FTH1–26500的Tyr30接触占有率79.2%，Arg23为4.1%；3-HAA参考Ser31/Ser59占有率极低。 蛋白骨架较稳定不代表配体保留；FTH1–26500接触保留优于另外两个当前模拟体系，尚需直接结合测定。
+FigureS13,A,ICAM1_326782 pca,ICAM1–326782主成分投影,时间着色的独立PCA展示该体系构象采样路径。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,B,ICAM1_326782 fel,ICAM1–326782相对构象景观,相对−ln(P/Pmax)展示该体系高占有率构象区域；不代表结合自由能。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,C,ICAM1_326782 dccm,ICAM1–326782动态交叉相关,Cα动态交叉相关揭示该体系残基协同及反向运动。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,D,FTH1_26500 pca,FTH1–26500主成分投影,时间着色的独立PCA展示该体系构象采样路径。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,E,FTH1_26500 fel,FTH1–26500相对构象景观,相对−ln(P/Pmax)展示该体系高占有率构象区域；不代表结合自由能。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,F,FTH1_26500 dccm,FTH1–26500动态交叉相关,Cα动态交叉相关揭示该体系残基协同及反向运动。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,G,FTH1_3HAA pca,FTH1–3-HAA主成分投影,时间着色的独立PCA展示该体系构象采样路径。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,H,FTH1_3HAA fel,FTH1–3-HAA相对构象景观,相对−ln(P/Pmax)展示该体系高占有率构象区域；不代表结合自由能。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。
+FigureS13,I,FTH1_3HAA dccm,FTH1–3-HAA动态交叉相关,Cα动态交叉相关揭示该体系残基协同及反向运动。 每个体系独立PCA及相对占有率景观描述构象采样；不同体系坐标和相对景观不用于计算结合自由能差。

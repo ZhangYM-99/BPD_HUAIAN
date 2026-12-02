@@ -1,0 +1,33 @@
+{
+  "python_files_syntax_checked": 32,
+  "archived_statistical_comparisons": 58,
+  "maximum_absolute_errors": {
+    "Air_mean": 8.326672684688674e-17,
+    "Hyperoxia_mean": 8.326672684688674e-17,
+    "Hyperoxia_minus_Air": 9.020562075079397e-17,
+    "p_exact": 0.0,
+    "BH_FDR_within_target": 0.0,
+    "BH_FDR_global": 0.0
+  },
+  "R_native_parse_verified": false,
+  "heavy_models_rerun": false,
+  "note": "Refactoring validation does not replace model-environment reproduction.",
+  "all_spatial_retesting": {
+    "niche_statistics_no_gxz12.csv": {
+      "rows": 12,
+      "max_P_FDR_error": 0.0
+    },
+    "spatial_program_statistics_no_gxz12.csv": {
+      "rows": 38,
+      "max_P_FDR_error": 0.0
+    },
+    "all_MCN_statistics_no_gxz12.csv": {
+      "rows": 58,
+      "max_P_FDR_error": 0.0
+    }
+  },
+  "unit_tests": {
+    "passed": 4,
+    "failed": 0
+  }
+}
